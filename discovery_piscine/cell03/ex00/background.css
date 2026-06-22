@@ -1,0 +1,23 @@
+body{
+	background-color: beige;
+	transition: all 0.3 ease;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+button {
+	padding:30px;
+	background-color: white;
+	border-color: rgb(83, 83, 83);
+	border-radius: 50%;
+	border-style: outset;
+	box-shadow: 3px 3px 5px rgba(116, 116, 116, 0.753);
+	font-size: 20px;
+	font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	transition: all 0.5 ease;
+}
+button:hover{
+	background-color: rgb(236, 236, 214);
+	padding: 32px;
+}
